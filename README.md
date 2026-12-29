@@ -46,3 +46,7 @@ ICT-Lab-portfolio-2026-CYS-86/
 - Formulas, conditional functions and charts in MS Excel
 - Variables, conditions, loops and lists in Snap!
 - Version control with Git and GitHub
+
+## How to Clone
+
+Run `git clone` followed by this repository's URL.
